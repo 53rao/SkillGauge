@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SkillGauge : Instrumenting Interview & Role Readiness with AI 
 
-## Getting Started
+Built for the **AWS Weekend Productivity Challenge** (`#productivity`).   
+ SkillGauge is a rigorous, self-enforcing career readiness web app. It replaces passive study checklists with active, real-time AI verification.
 
-First, run the development server:
+👉 **Live Demo:** [https://main.d1fbzhxd9wd1of.amplifyapp.com](https://main.d1fbzhxd9wd1of.amplifyapp.com)
+
+---
+
+## 💡 Purpose & How It Works
+
+Most job seekers track study progress with simple checkboxes that require zero proof of understanding. Skill Gauge acts as an **Instrument Panel** where self-checking is disabled:
+
+1. **Predefined & Custom AI Roadmaps:** Pick from hardcoded roles (*Google L5*, *Stripe L3*) or enter any custom company and role (*e.g. Netflix — Senior Platform Engineer*) to generate a tailored 5–7 item AI study roadmap.
+2. **No Cheating Allowed:** To advance a skill from open  to verified , you must click **"Open Quiz"**.
+3. **Active Bedrock Evaluation:** Amazon Bedrock generates a specific, scenario-based interview question. You must articulate your engineering reasoning. The model grades your response and only marks the skill `Verified` if you demonstrate genuine mastery.
+4. **100% Client-Side Privacy:** All progress tracking, custom targets, and deadlines live directly in `localStorage`. Zero backend databases or user tracking.
+
+---
+
+## 🛠️ Tech Stack & Architecture
+
+* **Frontend:** [Next.js](https://nextjs.org) (App Router, Static Export), TypeScript, Tailwind CSS .
+* **Hosting / CDN:** AWS Amplify (Manual zip static deployment to Amazon S3 / CloudFront edge).
+* **API Gateway:** Amazon API Gateway HTTP API v2 (`payload-format-version 2.0`).
+* **Compute:** AWS Lambda (`Node.js 20.x`, `x86_64`) stateless router microservice.
+* **AI Engine:** Amazon Bedrock (`amazon.nova-lite-v1:0`) invoked using the modern **AWS SDK v3 Converse API**.
+* **Security:** AWS IAM least-privilege execution role (`bedrock:InvokeModel`).
+
+---
+
+## 🚀 Quick Start (Local Development)
 
 ```bash
+# 1. Install dependencies
+npm install
+
+# 2. Start local dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To generate a static production bundle:
+```bash
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📄 License & Compliance
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* **MIT-0 License:** All source code and configurations in this repository are licensed under the MIT-0 License (MIT No Attribution). See Section 3 of the AWS Builder Terms.
+* **Disclaimer:** Created in an independent personal capacity for the AWS Weekend Productivity Challenge. Not affiliated with or endorsed by Amazon Web Services (AWS).

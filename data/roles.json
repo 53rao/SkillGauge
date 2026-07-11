@@ -1,0 +1,52 @@
+[
+  {
+    "roleId": "google-senior-frontend",
+    "company": "Google",
+    "role": "Senior Frontend Engineer (L5)",
+    "skills": [
+      { "itemId": "g1", "skillName": "React performance optimization" },
+      { "itemId": "g2", "skillName": "Web accessibility (WCAG)" },
+      { "itemId": "g3", "skillName": "System design: frontend architecture" },
+      { "itemId": "g4", "skillName": "TypeScript advanced types" },
+      { "itemId": "g5", "skillName": "Behavioral: leadership examples" },
+      { "itemId": "g6", "skillName": "Browser rendering pipeline" }
+    ]
+  },
+  {
+    "roleId": "stripe-fullstack",
+    "company": "Stripe",
+    "role": "Fullstack Product Engineer",
+    "skills": [
+      { "itemId": "s1", "skillName": "API design fundamentals" },
+      { "itemId": "s2", "skillName": "Payments/idempotency concepts" },
+      { "itemId": "s3", "skillName": "React + Node integration" },
+      { "itemId": "s4", "skillName": "SQL data modeling" },
+      { "itemId": "s5", "skillName": "Behavioral: ownership examples" }
+    ]
+  },
+  {
+    "roleId": "anthropic-ai-interface",
+    "company": "Anthropic",
+    "role": "AI Systems Interface Specialist",
+    "skills": [
+      { "itemId": "an1", "skillName": "LLM prompt design basics" },
+      { "itemId": "an2", "skillName": "API integration patterns" },
+      { "itemId": "an3", "skillName": "Frontend state management" },
+      { "itemId": "an4", "skillName": "Async/streaming UI patterns" },
+      { "itemId": "an5", "skillName": "Behavioral: ambiguity handling" },
+      { "itemId": "an6", "skillName": "Responsible AI basics" },
+      { "itemId": "an7", "skillName": "Testing async UI flows" }
+    ]
+  },
+  {
+    "roleId": "aws-swe-intern",
+    "company": "AWS",
+    "role": "SWE Intern",
+    "skills": [
+      { "itemId": "a1", "skillName": "Data structures fundamentals" },
+      { "itemId": "a2", "skillName": "AWS core services overview" },
+      { "itemId": "a3", "skillName": "Behavioral: STAR method basics" },
+      { "itemId": "a4", "skillName": "Git and version control" }
+    ]
+  }
+]

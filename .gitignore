@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# security and build binaries
+*.zip
+*.pkg
+*.pem
+*.key
+.env*
+.gemini
+brain/
+scratch/
