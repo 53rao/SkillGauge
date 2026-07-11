@@ -52,3 +52,5 @@ npm run build
 
 * **MIT-0 License:** All source code and configurations in this repository are licensed under the MIT-0 License (MIT No Attribution). See Section 3 of the AWS Builder Terms.
 * **Disclaimer:** Created in an independent personal capacity for the AWS Weekend Productivity Challenge. Not affiliated with or endorsed by Amazon Web Services (AWS).
+=======
+
